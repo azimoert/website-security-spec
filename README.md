@@ -16,6 +16,8 @@ A practical security specification for website owners, developers and AI assista
 
 Start with the [project profile](website-security-spec-en.md#sec-0-2) and [MAP](website-security-spec-en.md#sec-1), then choose the chapters and checks relevant to your project.
 
+**Scope and limitations.** This guide describes baseline security measures intended to reduce the risk of common attacks and data leaks. It is designed primarily for individual developers and small projects and does not replace professional security assessment or specialist advice.
+
 ### Using it with an AI assistant
 
 Attach the Markdown file in your preferred language and briefly describe your project, its user roles, data and integrations. Ask the assistant to start with the contents, project profile and MAP, read only the relevant chapters and references, and return requirement IDs, missing information and checks that need human review. Keep passwords, keys and real customer data out of the prompt.
@@ -31,6 +33,8 @@ Attach the Markdown file in your preferred language and briefly describe your pr
 - **[Методика тестирования и приёмки](website-security-spec.md#sec-11):** как составить план проверок, определить, что считать успешным результатом, и зафиксировать подтверждения. [Журнал приёмки](website-security-spec.md#sec-a) связывает результаты с версией проекта, на которой их получили.
 
 Начните с [паспорта проекта](website-security-spec.md#sec-0-2) и главы [MAP](website-security-spec.md#sec-1), затем выберите подходящие главы и проверки.
+
+**Область применения и ограничения.** Руководство описывает базовые меры защиты, направленные на снижение риска распространённых атак и утечек данных. Оно предназначено прежде всего для индивидуальных разработчиков и небольших проектов и не заменяет профессиональную оценку безопасности или консультацию специалистов.
 
 ### Как использовать с ИИ
 
