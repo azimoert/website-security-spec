@@ -4,17 +4,33 @@
 
 **Version / Версия:** 1.0.0.29 · **Authors / Авторы:** Philipp Antonov & Codex
 
-## What this is for
+## What this guide covers
 
-A ready-to-use specification for assigning website security work and checking that it was done. It works for new and existing projects. The 11 chapters contain 147 requirements with acceptance criteria. Start with the project profile and MAP, then pick the chapters that match your site, apps and integrations.
+A practical security specification for website owners, developers and AI assistants. Use it to define security work and check whether it has been done.
+
+> **11 chapters · 147 testable requirements**  
+> Each requirement has a permanent ID and an acceptance criterion.
+
+- **Security recommendations:** websites and backends, mobile and desktop apps, integrations and AI bots.
+- **[Testing and acceptance](website-security-spec-en.md#sec-11):** plan what to test, decide what counts as a pass and record the evidence. The [acceptance register](website-security-spec-en.md#sec-a) ties each result to the version tested.
+
+Start with the [project profile](website-security-spec-en.md#sec-0-2) and [MAP](website-security-spec-en.md#sec-1), then choose the chapters and checks relevant to your project.
 
 ### Using it with an AI assistant
 
 Attach the Markdown file in your preferred language and briefly describe your project, its user roles, data and integrations. Ask the assistant to start with the contents, project profile and MAP, read only the relevant chapters and references, and return requirement IDs, missing information and checks that need human review. Keep passwords, keys and real customer data out of the prompt.
 
-## Что это и зачем
+## Что есть в руководстве
 
-Готовое ТЗ, по которому можно поставить разработчику задачи по защите сайта и проверить, что они выполнены. Подходит и для нового, и для уже работающего проекта. Внутри 11 глав и 147 требований с критериями приёмки. Не нужно применять всё подряд: начните с паспорта проекта и главы MAP, затем выберите главы под свой сайт, приложения и интеграции.
+Практическое ТЗ для владельцев сайтов, разработчиков и ИИ-помощников. Оно помогает поставить задачи по безопасности и проверить, что они выполнены.
+
+> **11 глав · 147 проверяемых требований**  
+> У каждого требования есть постоянный ID и критерий приёмки.
+
+- **Рекомендации по защите:** сайты и серверная часть, мобильные и настольные приложения, интеграции и ИИ-боты.
+- **[Методика тестирования и приёмки](website-security-spec.md#sec-11):** как составить план проверок, определить, что считать успешным результатом, и зафиксировать подтверждения. [Журнал приёмки](website-security-spec.md#sec-a) связывает результаты с версией проекта, на которой их получили.
+
+Начните с [паспорта проекта](website-security-spec.md#sec-0-2) и главы [MAP](website-security-spec.md#sec-1), затем выберите подходящие главы и проверки.
 
 ### Как использовать с ИИ
 
