@@ -12,7 +12,7 @@ status: stable
 
 **Authors:** Philipp Antonov and Codex.
 
-[Русская версия](website-security-spec.md)
+[Русская версия](website-security-spec-ru.md)
 
 **First stable release · 1.0.0.29** Keep control of the website, client applications and release process, restrict access to customer data and restore service after failure. Acceptance produces a list of verified requirements with evidence and explicit outstanding questions.
 
