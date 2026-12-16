@@ -1,7 +1,7 @@
 ---
 document_id: website-security-spec
-version: "1.0.0.29"
-date: "2026-12-12"
+version: "1.0.1.30"
+date: "2026-12-16"
 language: en
 authors: ["Philipp Antonov", "Codex"]
 scope: [website, mobile_app, desktop_app, shared_backend, ai_bot]
@@ -14,7 +14,7 @@ status: stable
 
 [Русская версия](website-security-spec-ru.md)
 
-**First stable release · 1.0.0.29** Keep control of the website, client applications and release process, restrict access to customer data and restore service after failure. Acceptance produces a list of verified requirements with evidence and explicit outstanding questions.
+**Stable edition · 1.0.1.30** Keep control of the website, client applications and release process, restrict access to customer data and restore service after failure. Acceptance produces a list of verified requirements with evidence and explicit outstanding questions.
 
 Scope includes the website, mobile and desktop clients selected in the project profile, their backend services and distribution channels. Include payments, CRM and AI features where used. Apply AI_BOT to assistants embedded in a website or messaging platform.
 
@@ -85,7 +85,7 @@ Scope includes the website, mobile and desktop clients selected in the project p
 - Record decisions separately from requirements. A missing row is a missing decision. If applicability is uncertain, enter `unknown` and name the missing fact. Applicability values are `unknown`, `yes`, `no`. States are `open`, `blocked`, `verified`, `retired`.
 - Requirements appear in tables headed ID, Applicability, Task and Acceptance criteria. Other occurrences of IDs are references. Use `verified` only with `yes` and evidence for every applicable condition. For `no`, give a reason and leave state blank. Use `retired` for a withdrawn requirement. For `blocked`, record the obstacle and condition for resuming. Verification requires an owner, date, version and evidence. Record platform limitations with the owner’s decision.
 - The assistant identifies gaps, proposes changes and links evidence to IDs. This guide grants no authorization to change production or run checks. Example values do not set limits. Use sanitized evidence without passwords, keys or personal links.
-- References S1–S142 explain the requirements. Check actual settings against the documentation for your product version.
+- References S1–S143 explain the requirements. Check actual settings against the documentation for your product version.
 
 <a id="sec-1"></a>
 
@@ -139,7 +139,7 @@ Check the order list, individual order and PDF separately. Enforce access on the
 
 | ID | Applicability | Task | Acceptance criteria |
 |---|---|---|---|
-| ACC-01 | Always | **3.1** Enforce HTTPS | Verify live addresses and certificates for the public site, accounts and applicable APIs. Login, submission and authenticated navigation stay on HTTPS. HTTP endpoints accept no secrets and redirect to the agreed secure destination. |
+| ACC-01 | Always | **3.1** Enforce HTTPS | Verify live addresses and certificates for the public site, accounts and applicable APIs. Login, submission and authenticated navigation stay on HTTPS. Plain HTTP must not process protected operations. In the release configuration trace a synthetic login and an authenticated API request in the browser network panel. Check the actual request URLs, redirects and page resources: all use HTTPS, including the first request containing credentials. Where WebSockets carry application data, verify wss://. Test any plain HTTP entry point with a separate request containing no credentials: expect redirection to HTTPS or rejection. A redirect after credentials were sent over HTTP fails acceptance. Record host, scheme and outcome without cookies, request bodies or tokens. See S143. |
 | ACC-02 | Session cookies | **3.2** Protect cookies | Check each production cookie’s Secure, HttpOnly, SameSite, domain and path in the response. In staging, verify normal login including return from external identity providers where used. |
 | ACC-03 | Stored passwords | **3.3** Protect password storage | Record active password hashing, salts and work factors or scoped managed-provider evidence. Verify absence of cleartext passwords from storage and logs using a synthetic password. Retain only the result. |
 | ACC-04 | Sessions | **3.4** Terminate sessions | Specify lifetimes and logout scope (this device or all devices). After logout and expiry, the server denies fresh protected requests using the old session. Verify the agreed effect on a second device. |
@@ -672,6 +672,7 @@ S1–S64 retain their original identifiers. The extended register includes chapt
 - S140 — [OWASP · Input validation](https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html)
 - S141 — [OWASP · SQL injection prevention](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)
 - S142 — [OWASP · Cross-site scripting prevention](https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html)
+- S143 — [OWASP · Transport Layer Security](https://cheatsheetseries.owasp.org/cheatsheets/Transport_Layer_Security_Cheat_Sheet.html)
 
 <a id="sec-b-1"></a>
 
@@ -771,3 +772,4 @@ Record the full version in the version field and add a dated history entry. Earl
 | 27 | 0.4.14.27 | 2026-12-12 | Clarified PEN-01–PEN-07. Added PEN-08 on sampling limits and examples for missing decisions and evidence reuse. |
 | 28 | 0.4.14.28 | 2026-12-12 | Published coordinated Russian and English editions with author credits, numbered chapters and tasks, contents and a consolidated source register. |
 | 29 | 1.0.0.29 | 2026-12-12 | First stable release of the bilingual specification as a standalone project. |
+| 30 | 1.0.1.30 | 2026-12-16 | Clarified ACC-01 transport encryption checks and added source S143. |

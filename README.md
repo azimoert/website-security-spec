@@ -2,11 +2,11 @@
 
 [English guide](website-security-spec-en.md) · [Русское руководство](website-security-spec-ru.md)
 
-**Version / Версия:** 1.0.0.29 · **Authors / Авторы:** Philipp Antonov & Codex
+**Version / Версия:** 1.0.1.30 · **Authors / Авторы:** Philipp Antonov & Codex
 
 ## What this guide covers
 
-A practical security specification for website owners, developers and AI assistants. Use it to define security work and check whether it has been done.
+A checklist for anyone building a website, app or AI bot. Use it to decide what to protect and how to check that the protection works. For example, ACC-01 shows how to verify that a login form sends credentials over HTTPS.
 
 > **11 chapters · 147 testable requirements**  
 > Each requirement has a permanent ID and an acceptance criterion.
@@ -24,7 +24,7 @@ Attach the Markdown file in your preferred language and briefly describe your pr
 
 ## Что есть в руководстве
 
-Практическое ТЗ для владельцев сайтов, разработчиков и ИИ-помощников. Оно помогает поставить задачи по безопасности и проверить, что они выполнены.
+Чек-лист для тех, кто делает сайт, приложение или ИИ-бота. Он помогает понять, что защитить и как проверить результат. Например, по пункту ACC-01 можно проверить, что форма входа отправляет пароль по HTTPS.
 
 > **11 глав · 147 проверяемых требований**  
 > У каждого требования есть постоянный ID и критерий приёмки.
